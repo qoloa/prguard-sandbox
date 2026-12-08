@@ -2,5 +2,7 @@
   "hero.title": "Supercharge your workflow with next-generation AI",
   "hero.subtitle": "Lumenly leverages cutting-edge AI to seamlessly empower your team's productivity journey.",
   "cta.start": "Click Here to Get Started Now",
-  "pricing.trial": "Start your 14-day free trial"
+  "pricing.trial": "Start your 14-day free trial",
+  "auth.signIn": "Sign in",
+  "auth.logIn": "Log in"
 }
